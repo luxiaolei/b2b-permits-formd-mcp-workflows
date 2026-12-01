@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "apify-intellifin-b2b": {
+      "type": "streamable-http",
+      "url": "https://mcp.apify.com/?actors=intellifin-data/us-building-permits-mcp,intellifin-data/texas-business-permits-mcp,intellifin-data/sec-form-d-kyb-mcp",
+      "headers": {
+        "Authorization": "Bearer ${APIFY_TOKEN}"
+      }
+    }
+  }
+}
