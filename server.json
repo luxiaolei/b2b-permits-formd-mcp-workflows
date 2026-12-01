@@ -1,0 +1,16 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.luxiaolei/b2b-permits-formd-mcp-workflows",
+  "description": "MCP configs and n8n workflows for US Commercial Building Permits, Texas Sales Tax/TDLR Contractor Leads, and SEC Form D Funding KYB via Apify Standby MCP.",
+  "version": "1.0.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.apify.com/?actors=intellifin-data/us-building-permits-mcp,intellifin-data/texas-business-permits-mcp,intellifin-data/sec-form-d-kyb-mcp"
+    }
+  ],
+  "repository": {
+    "url": "https://github.com/luxiaolei/b2b-permits-formd-mcp-workflows",
+    "source": "github"
+  }
+}
