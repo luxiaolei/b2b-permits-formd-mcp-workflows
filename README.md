@@ -9,7 +9,7 @@ git clone https://github.com/luxiaolei/b2b-permits-formd-mcp-workflows && cd b2b
 |---|---|---|---|
 | **Apify Standby MCP Actors (`MIT` configs)** | NYC/Chicago/Austin/SF Permits, TX Sales Tax & TDLR, SEC Form D KYB | `$49-$299/mo` lead databases | **Pay-per-event (`apify.com`)** |
 | **n8n Weekday 8AM Slack Digest** | Automated `$1M+` Form D + `$100k+` Commercial Permits | Manual Zapier/ops builds | **Free JSON in `workflows/`** |
-| **Morning 8AM Signal Pipeline** | Deduplicated daily feed direct to Slack / HubSpot / Email | `$499-$1,500/mo` B2B data | **`$399-$799/mo` ([Subscribe](https://money-scout-cws-license.ab-claudecodegate.workers.dev/signal-pipeline))** |
+| **Morning 8AM Signal Pipeline** | Deduplicated daily feed direct to Slack / HubSpot / Email | `$499-$1,500/mo` B2B data | **`$399-$799/mo` ([Subscribe](https://tools.intellifin.org/signal-pipeline))** |
 
 > **Official MCP Registry (`v1.0.0`)**: Active at [`io.github.luxiaolei/b2b-permits-formd-mcp-workflows`](https://registry.modelcontextprotocol.io/v0/servers?search=io.github.luxiaolei/b2b-permits-formd-mcp-workflows) · Apify Store: [`intellifin-data`](https://apify.com/intellifin-data)
 
