@@ -2,6 +2,7 @@
 
 Ready-to-import **Claude Desktop / Cursor MCP configs**, **n8n Slack automation workflows**, and **Node.js starter scripts** for the live pure-HTTP Apify B2B datasets published by **[IntelliFin Data](https://apify.com/intellifin-data)**.
 
+> **Official MCP Registry**: Verified active at [`io.github.luxiaolei/b2b-permits-formd-mcp-workflows`](https://registry.modelcontextprotocol.io/v0/servers?search=io.github.luxiaolei/b2b-permits-formd-mcp-workflows) (`v1.0.0`, Streamable HTTP).  
 > **Want Managed Daily 8:00 AM Signals Without Configuring Actors?**  
 > Subscribe to **[Morning 8AM Signal Pipeline ($399–$799/mo)](https://money-scout-cws-license.ab-claudecodegate.workers.dev/signal-pipeline)** for deduplicated, threshold-filtered US commercial permits, Texas new businesses, and SEC Form D executive leads pushed directly to Slack, HubSpot, or email.
 
