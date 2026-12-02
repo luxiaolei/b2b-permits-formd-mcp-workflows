@@ -1,10 +1,17 @@
-# B2B Permits, Texas New Businesses & SEC Form D Funding — MCP & n8n Starter Workflows
+# B2B Permits, Texas New Businesses & SEC Form D MCP + n8n Workflows
 
-Ready-to-import **Claude Desktop / Cursor MCP configs**, **n8n Slack automation workflows**, and **Node.js starter scripts** for the live pure-HTTP Apify B2B datasets published by **[IntelliFin Data](https://apify.com/intellifin-data)**.
+Connect Claude Desktop, Cursor, or Node 22+ to live US permit & SEC Form D executive leads in 30 seconds:
+```bash
+git clone https://github.com/luxiaolei/b2b-permits-formd-mcp-workflows && cd b2b-permits-formd-mcp-workflows && APIFY_TOKEN=apify_api_... node scripts/query-apify-b2b.mjs sec
+```
 
-> **Official MCP Registry**: Verified active at [`io.github.luxiaolei/b2b-permits-formd-mcp-workflows`](https://registry.modelcontextprotocol.io/v0/servers?search=io.github.luxiaolei/b2b-permits-formd-mcp-workflows) (`v1.0.0`, Streamable HTTP).  
-> **Want Managed Daily 8:00 AM Signals Without Configuring Actors?**  
-> Subscribe to **[Morning 8AM Signal Pipeline ($399–$799/mo)](https://money-scout-cws-license.ab-claudecodegate.workers.dev/signal-pipeline)** for deduplicated, threshold-filtered US commercial permits, Texas new businesses, and SEC Form D executive leads pushed directly to Slack, HubSpot, or email.
+| Workflow Option | Target Data | Typical Enterprise SaaS | IntelliFin B2B Price |
+|---|---|---|---|
+| **Apify Standby MCP Actors (`MIT` configs)** | NYC/Chicago/Austin/SF Permits, TX Sales Tax & TDLR, SEC Form D KYB | `$49-$299/mo` lead databases | **Pay-per-event (`apify.com`)** |
+| **n8n Weekday 8AM Slack Digest** | Automated `$1M+` Form D + `$100k+` Commercial Permits | Manual Zapier/ops builds | **Free JSON in `workflows/`** |
+| **Morning 8AM Signal Pipeline** | Deduplicated daily feed direct to Slack / HubSpot / Email | `$499-$1,500/mo` B2B data | **`$399-$799/mo` ([Subscribe](https://money-scout-cws-license.ab-claudecodegate.workers.dev/signal-pipeline))** |
+
+> **Official MCP Registry (`v1.0.0`)**: Active at [`io.github.luxiaolei/b2b-permits-formd-mcp-workflows`](https://registry.modelcontextprotocol.io/v0/servers?search=io.github.luxiaolei/b2b-permits-formd-mcp-workflows) · Apify Store: [`intellifin-data`](https://apify.com/intellifin-data)
 
 ## Included Live MCP & Apify Actors (`PAY_PER_EVENT`, Zero Proxy Overhead)
 
@@ -43,5 +50,5 @@ APIFY_TOKEN=apify_api_... node scripts/query-apify-b2b.mjs texas
 
 ---
 More developer & GTM tools from **IntelliFin Limited** (Hong Kong):
-- Chrome Web Store: [AdScope — Meta Ad Library CSV & Media Exporter](https://chromewebstore.google.com/detail/adscope-%E2%80%94-meta-ad-library/jmigcgdcpoghgkbokfelloifipklndbf) · [ASINPulse — Amazon Bulk ASIN, Price, BSR & Review Exporter](https://chromewebstore.google.com/detail/asinpulse-%E2%80%94-amazon-bulk-a/gcjhpekakbcemolnbmplaaaankbhdmoi)
+- Chrome Web Store: [AdScope : Meta Ad Library CSV & Media Exporter](https://chromewebstore.google.com/detail/adscope-%E2%80%94-meta-ad-library/jmigcgdcpoghgkbokfelloifipklndbf) · [ASINPulse : Amazon Bulk ASIN, Price, BSR & Review Exporter](https://chromewebstore.google.com/detail/asinpulse-%E2%80%94-amazon-bulk-a/gcjhpekakbcemolnbmplaaaankbhdmoi)
 - Lemon Squeezy -> Stripe License Compatibility Bridge: https://github.com/luxiaolei/lemon-squeezy-stripe-license-spec
