@@ -1,5 +1,11 @@
 # B2B Permits, Texas New Businesses & SEC Form D MCP + n8n Workflows
 
+<p align="center">
+  <a href="https://tools.intellifin.org/signal-pipeline"><img src="./assets/signal_pipeline_preview.png" alt="Morning 8AM Signal Pipeline & B2B Permits MCP" width="760" /></a>
+</p>
+
+**Hosted Endpoints & Connectors**: [**Glama MCP Connector**](https://glama.ai/mcp/connectors/io.github.luxiaolei/b2b-permits-formd-mcp-workflows) | [**Official MCP Registry (`v1.0.0`)**](https://registry.modelcontextprotocol.io/v0/servers?search=io.github.luxiaolei/b2b-permits-formd-mcp-workflows) | [**Apify Pay-Per-Event Actors**](https://apify.com/intellifin-data) | [**Managed 8AM Slack/HubSpot Feed (`$399/mo`)**](https://tools.intellifin.org/signal-pipeline)
+
 Connect Claude Desktop, Cursor, or Node 22+ to live US permit & SEC Form D executive leads in 30 seconds:
 ```bash
 git clone https://github.com/luxiaolei/b2b-permits-formd-mcp-workflows && cd b2b-permits-formd-mcp-workflows && APIFY_TOKEN=apify_api_... node scripts/query-apify-b2b.mjs sec
