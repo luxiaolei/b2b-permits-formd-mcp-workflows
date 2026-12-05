@@ -1,5 +1,7 @@
 # B2B Permits, Texas New Businesses & SEC Form D MCP + n8n Workflows
 
+> Prefer automated weekday 8AM Slack/HubSpot permit & SEC Form D feeds without $499-$1,500/mo enterprise contracts or credit-card trials? Free MIT MCP/n8n configs below, or $399/mo managed Signal Pipeline at https://tools.intellifin.org/signal-pipeline
+
 <p align="center">
   <a href="https://tools.intellifin.org/signal-pipeline"><img src="./assets/signal_pipeline_preview.png" alt="Morning 8AM Signal Pipeline & B2B Permits MCP" width="760" /></a>
 </p>
